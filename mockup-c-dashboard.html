@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Fix-It Hub — Mockup C · App Dashboard</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://unpkg.com/lucide@latest"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        fontFamily: { sans: ['"Plus Jakarta Sans"', 'sans-serif'] },
+        colors: {
+          brand:  { DEFAULT:'#15B877', 600:'#0FA869', 700:'#0E8C58', ink:'#0B2018' },
+          mint:   { 50:'#F2FBF6', 100:'#E5F7EC', 200:'#CFEFDC' },
+          sun:    { DEFAULT:'#FFD21E' },
+        },
+        boxShadow: { card:'0 4px 24px -10px rgba(11,32,24,0.14)' }
+      }
+    }
+  }
+</script>
+<style>html{scroll-behavior:smooth}.scrollbar-none::-webkit-scrollbar{display:none}</style>
+</head>
+<body class="font-sans text-brand-ink bg-mint-50 antialiased">
+
+<div class="flex min-h-screen">
+
+  <!-- SIDEBAR -->
+  <aside class="hidden lg:flex flex-col w-64 bg-white border-r border-mint-100 p-5 sticky top-0 h-screen">
+    <a href="#" class="flex items-center gap-2.5 px-2 mb-8">
+      <span class="w-9 h-9 rounded-xl bg-brand grid place-items-center text-white"><i data-lucide="wrench" class="w-5 h-5"></i></span>
+      <span class="font-extrabold text-lg">Fix-It Hub</span>
+    </a>
+    <nav class="space-y-1 text-sm font-semibold">
+      <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded-xl bg-mint-100 text-brand-700"><i data-lucide="home" class="w-5 h-5"></i> Home</a>
+      <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded-xl text-brand-ink/60 hover:bg-mint-50"><i data-lucide="scan-search" class="w-5 h-5"></i> AI Diagnose</a>
+      <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded-xl text-brand-ink/60 hover:bg-mint-50"><i data-lucide="calendar-check" class="w-5 h-5"></i> Bookings</a>
+      <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded-xl text-brand-ink/60 hover:bg-mint-50"><i data-lucide="package" class="w-5 h-5"></i> My Appliances</a>
+      <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded-xl text-brand-ink/60 hover:bg-mint-50"><i data-lucide="user" class="w-5 h-5"></i> Profile</a>
+    </nav>
+    <div class="mt-auto bg-brand-ink text-white rounded-2xl p-4">
+      <i data-lucide="sparkles" class="w-5 h-5 text-sun"></i>
+      <p class="font-bold text-sm mt-2">Scan an appliance</p>
+      <p class="text-xs text-white/60 mt-1">Let AI diagnose it in seconds.</p>
+      <button class="mt-3 w-full bg-brand text-white text-sm font-bold py-2 rounded-lg hover:bg-brand-600">Open AI scan</button>
+    </div>
+  </aside>
+
+  <!-- MAIN -->
+  <main class="flex-1 min-w-0">
+
+    <!-- topbar -->
+    <div class="sticky top-0 z-30 bg-mint-50/90 backdrop-blur px-6 lg:px-8 py-4 flex items-center gap-4 border-b border-mint-100">
+      <div class="flex-1 flex items-center gap-2 bg-white rounded-full px-4 py-2.5 shadow-card max-w-lg">
+        <i data-lucide="search" class="w-5 h-5 text-brand-ink/40"></i>
+        <input class="bg-transparent w-full text-sm outline-none placeholder:text-brand-ink/40" placeholder="Search a service or technician…">
+      </div>
+      <button class="relative w-10 h-10 rounded-full bg-white shadow-card grid place-items-center"><i data-lucide="bell" class="w-5 h-5"></i><span class="absolute top-2 right-2.5 w-2 h-2 bg-sun rounded-full"></span></button>
+      <div class="flex items-center gap-2 bg-white rounded-full pl-1 pr-3 py-1 shadow-card">
+        <span class="w-8 h-8 rounded-full bg-brand text-white grid place-items-center text-xs font-bold">BU</span>
+        <span class="text-sm font-semibold hidden sm:block">Budi</span>
+      </div>
+    </div>
+
+    <div class="p-6 lg:p-8 space-y-6">
+
+      <!-- greeting / hero card -->
+      <section class="rounded-3xl bg-brand text-white p-7 md:p-9 relative overflow-hidden">
+        <div class="absolute -right-10 -bottom-16 w-64 h-64 rounded-full bg-white/10"></div>
+        <div class="absolute right-16 -top-12 w-40 h-40 rounded-full bg-white/10"></div>
+        <div class="relative flex flex-col md:flex-row md:items-center justify-between gap-6">
+          <div>
+            <p class="text-white/80 text-sm flex items-center gap-1.5"><i data-lucide="map-pin" class="w-4 h-4"></i> Surabaya, Jawa Timur</p>
+            <h1 class="text-3xl md:text-4xl font-extrabold mt-2">Good morning, Budi 👋</h1>
+            <p class="text-white/80 mt-1.5">Something wrong with a home appliance? Let's fix it.</p>
+            <div class="mt-5 flex flex-wrap gap-3">
+              <button class="bg-white text-brand-ink font-bold text-sm px-5 py-2.5 rounded-full hover:bg-mint-50 inline-flex items-center gap-2"><i data-lucide="scan-search" class="w-4 h-4 text-brand"></i> Diagnose with AI</button>
+              <button class="bg-brand-ink/30 border border-white/30 text-white font-bold text-sm px-5 py-2.5 rounded-full hover:bg-brand-ink/50 inline-flex items-center gap-2"><i data-lucide="calendar-plus" class="w-4 h-4"></i> Book a technician</button>
+            </div>
+          </div>
+          <!-- home health ring -->
+          <div class="bg-white/10 border border-white/20 rounded-2xl p-5 text-center min-w-[160px]">
+            <p class="text-xs text-white/70 font-semibold">HOME HEALTH</p>
+            <p class="text-5xl font-extrabold mt-1">78<span class="text-2xl">%</span></p>
+            <p class="text-xs text-sun font-semibold mt-1">1 appliance needs attention</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- quick categories -->
+      <section>
+        <div class="flex items-center justify-between mb-4">
+          <h2 class="font-extrabold text-lg">Our services</h2>
+          <a href="#" class="text-sm font-bold text-brand inline-flex items-center gap-1">See all <i data-lucide="chevron-right" class="w-4 h-4"></i></a>
+        </div>
+        <div class="grid grid-cols-3 md:grid-cols-6 gap-3">
+          <a href="#" class="bg-white rounded-2xl p-4 text-center shadow-card hover:-translate-y-0.5 transition"><span class="w-11 h-11 mx-auto rounded-xl bg-mint-100 grid place-items-center"><i data-lucide="wind" class="w-5 h-5 text-brand"></i></span><p class="text-xs font-bold mt-2">AC &amp; HVAC</p></a>
+          <a href="#" class="bg-white rounded-2xl p-4 text-center shadow-card hover:-translate-y-0.5 transition"><span class="w-11 h-11 mx-auto rounded-xl bg-blue-50 grid place-items-center"><i data-lucide="refrigerator" class="w-5 h-5 text-blue-500"></i></span><p class="text-xs font-bold mt-2">Fridge</p></a>
+          <a href="#" class="bg-white rounded-2xl p-4 text-center shadow-card hover:-translate-y-0.5 transition"><span class="w-11 h-11 mx-auto rounded-xl bg-purple-50 grid place-items-center"><i data-lucide="washing-machine" class="w-5 h-5 text-purple-500"></i></span><p class="text-xs font-bold mt-2">Washer</p></a>
+          <a href="#" class="bg-white rounded-2xl p-4 text-center shadow-card hover:-translate-y-0.5 transition"><span class="w-11 h-11 mx-auto rounded-xl bg-amber-50 grid place-items-center"><i data-lucide="tv" class="w-5 h-5 text-amber-500"></i></span><p class="text-xs font-bold mt-2">TV</p></a>
+          <a href="#" class="bg-white rounded-2xl p-4 text-center shadow-card hover:-translate-y-0.5 transition"><span class="w-11 h-11 mx-auto rounded-xl bg-red-50 grid place-items-center"><i data-lucide="microwave" class="w-5 h-5 text-red-400"></i></span><p class="text-xs font-bold mt-2">Oven</p></a>
+          <a href="#" class="bg-white rounded-2xl p-4 text-center shadow-card hover:-translate-y-0.5 transition"><span class="w-11 h-11 mx-auto rounded-xl bg-cyan-50 grid place-items-center"><i data-lucide="droplets" class="w-5 h-5 text-cyan-500"></i></span><p class="text-xs font-bold mt-2">Water Heater</p></a>
+        </div>
+      </section>
+
+      <!-- two-column: appliances + sidebar widgets -->
+      <div class="grid lg:grid-cols-3 gap-6">
+
+        <!-- my appliances -->
+        <section class="lg:col-span-2 bg-white rounded-3xl shadow-card p-6">
+          <div class="flex items-center justify-between mb-4">
+            <h2 class="font-extrabold text-lg">My appliances</h2>
+            <button class="text-sm font-bold text-brand inline-flex items-center gap-1"><i data-lucide="plus" class="w-4 h-4"></i> Add</button>
+          </div>
+          <div class="space-y-3">
+            <div class="flex items-center gap-4 p-3 rounded-2xl border border-mint-100">
+              <span class="w-12 h-12 rounded-xl bg-mint-100 grid place-items-center"><i data-lucide="wind" class="w-6 h-6 text-brand"></i></span>
+              <div class="flex-1 min-w-0"><p class="font-bold text-sm">AC Daikin 1PK</p><p class="text-xs text-brand-ink/45">FT25JV2S · last serviced Mar 2026</p>
+                <div class="h-1.5 rounded-full bg-mint-100 mt-2 w-40 max-w-full"><div class="h-full w-[78%] bg-brand rounded-full"></div></div></div>
+              <div class="text-right"><p class="font-extrabold text-brand">78%</p><p class="text-[11px] text-brand-ink/45">Good</p></div>
+            </div>
+            <div class="flex items-center gap-4 p-3 rounded-2xl border border-mint-100">
+              <span class="w-12 h-12 rounded-xl bg-blue-50 grid place-items-center"><i data-lucide="refrigerator" class="w-6 h-6 text-blue-500"></i></span>
+              <div class="flex-1 min-w-0"><p class="font-bold text-sm">Fridge Samsung 2P</p><p class="text-xs text-brand-ink/45">RT29K · last serviced Jan 2026</p>
+                <div class="h-1.5 rounded-full bg-mint-100 mt-2 w-40 max-w-full"><div class="h-full w-[91%] bg-brand rounded-full"></div></div></div>
+              <div class="text-right"><p class="font-extrabold text-brand">91%</p><p class="text-[11px] text-brand-ink/45">Excellent</p></div>
+            </div>
+            <div class="flex items-center gap-4 p-3 rounded-2xl border border-red-100 bg-red-50/40">
+              <span class="w-12 h-12 rounded-xl bg-purple-50 grid place-items-center"><i data-lucide="washing-machine" class="w-6 h-6 text-purple-500"></i></span>
+              <div class="flex-1 min-w-0"><p class="font-bold text-sm">Washer LG <span class="ml-1 align-middle inline-block w-2 h-2 bg-red-400 rounded-full"></span></p><p class="text-xs text-red-400 font-semibold">Needs attention · service overdue</p>
+                <div class="h-1.5 rounded-full bg-red-100 mt-2 w-40 max-w-full"><div class="h-full w-[55%] bg-red-400 rounded-full"></div></div></div>
+              <button class="text-xs font-bold text-white bg-brand px-3 py-2 rounded-lg hover:bg-brand-600">Book now</button>
+            </div>
+          </div>
+        </section>
+
+        <!-- right column -->
+        <div class="space-y-6">
+          <!-- upcoming booking -->
+          <section class="bg-white rounded-3xl shadow-card p-6">
+            <h2 class="font-extrabold text-lg mb-4">Upcoming</h2>
+            <div class="rounded-2xl bg-mint-50 p-4">
+              <div class="flex items-center gap-3">
+                <span class="w-10 h-10 rounded-full bg-brand text-white grid place-items-center text-xs font-bold">AW</span>
+                <div><p class="font-bold text-sm">Agus Wibowo</p><p class="text-xs text-brand-ink/45">AC &amp; HVAC Specialist · 4.9★</p></div>
+              </div>
+              <div class="mt-3 flex items-center justify-between text-sm">
+                <span class="inline-flex items-center gap-1.5 text-brand-ink/60"><i data-lucide="calendar" class="w-4 h-4"></i> Mon, 5 · 09:00</span>
+                <span class="font-extrabold text-brand">Rp 165.000</span>
+              </div>
+              <div class="mt-3 flex gap-2">
+                <button class="flex-1 bg-brand text-white text-xs font-bold py-2 rounded-lg hover:bg-brand-600">Track</button>
+                <button class="flex-1 bg-white border border-mint-200 text-xs font-bold py-2 rounded-lg">Message</button>
+              </div>
+            </div>
+          </section>
+
+          <!-- AI promo -->
+          <section class="bg-brand-ink text-white rounded-3xl p-6 relative overflow-hidden">
+            <div class="absolute -right-8 -bottom-8 w-32 h-32 rounded-full bg-brand/30 blur-2xl"></div>
+            <span class="text-xs font-extrabold text-brand">⚡ AI DIAGNOSTIC ENGINE</span>
+            <h3 class="font-bold text-lg mt-2 leading-snug">Auto-diagnose via camera</h3>
+            <p class="text-sm text-white/60 mt-1">Upload photo/video → AI spots the issue → matches a technician.</p>
+            <button class="mt-4 inline-flex items-center gap-2 bg-brand font-bold text-sm px-4 py-2 rounded-full hover:bg-brand-600">Start scan <i data-lucide="arrow-right" class="w-4 h-4"></i></button>
+          </section>
+        </div>
+      </div>
+
+      <!-- recommended technicians -->
+      <section>
+        <div class="flex items-center justify-between mb-4">
+          <h2 class="font-extrabold text-lg">Top-rated technicians near you</h2>
+          <a href="#" class="text-sm font-bold text-brand inline-flex items-center gap-1">Browse all <i data-lucide="chevron-right" class="w-4 h-4"></i></a>
+        </div>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+          <div class="bg-white rounded-2xl shadow-card p-5">
+            <div class="flex items-center gap-3"><span class="w-12 h-12 rounded-xl bg-brand text-white grid place-items-center font-bold">AW</span>
+              <div><p class="font-bold text-sm flex items-center gap-1">Agus Wibowo <i data-lucide="badge-check" class="w-4 h-4 text-brand"></i></p><p class="text-xs text-brand-ink/45">AC &amp; HVAC · 8 yrs</p></div></div>
+            <div class="flex flex-wrap gap-1.5 mt-3"><span class="text-[11px] font-semibold bg-mint-100 text-brand-700 px-2 py-1 rounded-md">Daikin Certified</span><span class="text-[11px] font-semibold bg-mint-100 text-brand-700 px-2 py-1 rounded-md">Top Rated</span></div>
+            <div class="flex items-center justify-between mt-4 text-sm"><span class="inline-flex items-center gap-1"><i data-lucide="star" class="w-4 h-4 text-sun fill-sun"></i> 4.9 · 128</span><span class="font-bold text-brand">from Rp 150k</span></div>
+          </div>
+          <div class="bg-white rounded-2xl shadow-card p-5">
+            <div class="flex items-center gap-3"><span class="w-12 h-12 rounded-xl bg-blue-500 text-white grid place-items-center font-bold">SR</span>
+              <div><p class="font-bold text-sm flex items-center gap-1">Sari Rahma <i data-lucide="badge-check" class="w-4 h-4 text-brand"></i></p><p class="text-xs text-brand-ink/45">Refrigeration · 6 yrs</p></div></div>
+            <div class="flex flex-wrap gap-1.5 mt-3"><span class="text-[11px] font-semibold bg-mint-100 text-brand-700 px-2 py-1 rounded-md">Samsung Partner</span><span class="text-[11px] font-semibold bg-mint-100 text-brand-700 px-2 py-1 rounded-md">Fast reply</span></div>
+            <div class="flex items-center justify-between mt-4 text-sm"><span class="inline-flex items-center gap-1"><i data-lucide="star" class="w-4 h-4 text-sun fill-sun"></i> 4.8 · 96</span><span class="font-bold text-brand">from Rp 120k</span></div>
+          </div>
+          <div class="bg-white rounded-2xl shadow-card p-5">
+            <div class="flex items-center gap-3"><span class="w-12 h-12 rounded-xl bg-purple-500 text-white grid place-items-center font-bold">DL</span>
+              <div><p class="font-bold text-sm flex items-center gap-1">Dimas Lesmana <i data-lucide="badge-check" class="w-4 h-4 text-brand"></i></p><p class="text-xs text-brand-ink/45">Laundry appliances · 5 yrs</p></div></div>
+            <div class="flex flex-wrap gap-1.5 mt-3"><span class="text-[11px] font-semibold bg-mint-100 text-brand-700 px-2 py-1 rounded-md">LG Certified</span><span class="text-[11px] font-semibold bg-mint-100 text-brand-700 px-2 py-1 rounded-md">Top Rated</span></div>
+            <div class="flex items-center justify-between mt-4 text-sm"><span class="inline-flex items-center gap-1"><i data-lucide="star" class="w-4 h-4 text-sun fill-sun"></i> 4.9 · 142</span><span class="font-bold text-brand">from Rp 130k</span></div>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+</div>
+
+<!-- mobile bottom nav -->
+<nav class="lg:hidden fixed bottom-0 inset-x-0 bg-white border-t border-mint-100 flex justify-around py-2 text-[11px] font-semibold">
+  <a href="#" class="flex flex-col items-center gap-0.5 text-brand"><i data-lucide="home" class="w-5 h-5"></i> Home</a>
+  <a href="#" class="flex flex-col items-center gap-0.5 text-brand-ink/50"><i data-lucide="scan-search" class="w-5 h-5"></i> Diagnose</a>
+  <a href="#" class="flex flex-col items-center gap-0.5 text-brand-ink/50"><i data-lucide="calendar-check" class="w-5 h-5"></i> Book</a>
+  <a href="#" class="flex flex-col items-center gap-0.5 text-brand-ink/50"><i data-lucide="package" class="w-5 h-5"></i> Appliances</a>
+  <a href="#" class="flex flex-col items-center gap-0.5 text-brand-ink/50"><i data-lucide="user" class="w-5 h-5"></i> Profile</a>
+</nav>
+
+<script>lucide.createIcons();</script>
+</body>
+</html>

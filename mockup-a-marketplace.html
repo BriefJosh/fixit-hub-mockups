@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Fix-It Hub — Mockup A · Marketplace</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://unpkg.com/lucide@latest"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Archivo:wght@800;900&display=swap" rel="stylesheet">
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        fontFamily: {
+          sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          display: ['Archivo', '"Plus Jakarta Sans"', 'sans-serif'],
+        },
+        colors: {
+          brand:  { DEFAULT:'#15B877', 600:'#0FA869', 700:'#0E8C58', ink:'#0B2018' },
+          mint:   { 50:'#F0FBF5', 100:'#E3F7EC', 200:'#CDEFDC' },
+          sun:    { DEFAULT:'#FFD21E', 600:'#F5B100' },
+        },
+        boxShadow: { soft:'0 12px 40px -12px rgba(11,32,24,0.18)', card:'0 4px 24px -8px rgba(11,32,24,0.12)' }
+      }
+    }
+  }
+</script>
+<style>
+  html{scroll-behavior:smooth}
+  .wave{clip-path:ellipse(140% 100% at 50% 0%)}
+  .mark{background:linear-gradient(180deg,transparent 55%,#FFD21E 55%)}
+</style>
+</head>
+<body class="font-sans text-brand-ink bg-white antialiased">
+
+<!-- NAV -->
+<header class="sticky top-0 z-50 bg-white/85 backdrop-blur border-b border-mint-100">
+  <div class="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
+    <a href="#" class="flex items-center gap-2.5">
+      <span class="w-9 h-9 rounded-xl bg-brand grid place-items-center text-white"><i data-lucide="wrench" class="w-5 h-5"></i></span>
+      <span class="font-extrabold text-lg tracking-tight">Fix-It Hub</span>
+    </a>
+    <nav class="hidden md:flex items-center gap-8 text-sm font-semibold text-brand-ink/70">
+      <a href="#services" class="hover:text-brand-ink">Services</a>
+      <a href="#how" class="hover:text-brand-ink">How it works</a>
+      <a href="#ai" class="hover:text-brand-ink">AI Diagnostics</a>
+      <a href="#trust" class="hover:text-brand-ink">For Technicians</a>
+    </nav>
+    <div class="flex items-center gap-3">
+      <a href="#" class="hidden sm:block text-sm font-semibold text-brand-ink/70 hover:text-brand-ink">Log in</a>
+      <a href="#" class="text-sm font-bold text-white bg-brand hover:bg-brand-600 px-4 py-2 rounded-full shadow-card">Sign up</a>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="relative bg-brand wave text-white overflow-hidden">
+  <div class="absolute inset-0 opacity-[0.08]" style="background-image:radial-gradient(circle at 20% 30%,#fff 2px,transparent 2px);background-size:34px 34px"></div>
+  <div class="relative max-w-7xl mx-auto px-6 pt-16 pb-28 grid lg:grid-cols-2 gap-12 items-center">
+    <div>
+      <span class="inline-flex items-center gap-2 text-xs font-bold bg-white/15 border border-white/25 rounded-full px-3 py-1.5 mb-5">
+        <i data-lucide="shield-check" class="w-4 h-4 text-sun"></i> Verified &amp; certified technicians only
+      </span>
+      <h1 class="font-display font-black text-5xl lg:text-6xl leading-[1.02] tracking-tight">
+        Trusted appliance<br>repair, <span class="text-sun">on demand.</span>
+      </h1>
+      <p class="mt-5 text-white/85 text-lg max-w-md">
+        Book a background-checked technician for your AC, fridge, washer and more — at a fixed price you see before you book.
+      </p>
+
+      <!-- booking bar -->
+      <div class="mt-8 bg-white rounded-2xl p-2 shadow-soft flex flex-col sm:flex-row gap-2 max-w-xl">
+        <div class="flex-1 flex items-center gap-2 px-3 py-2.5 rounded-xl bg-mint-50">
+          <i data-lucide="search" class="w-5 h-5 text-brand"></i>
+          <input class="bg-transparent w-full text-brand-ink placeholder:text-brand-ink/40 text-sm font-medium outline-none" placeholder="What needs fixing? e.g. AC not cooling">
+        </div>
+        <div class="flex items-center gap-2 px-3 py-2.5 rounded-xl bg-mint-50 sm:w-40">
+          <i data-lucide="map-pin" class="w-5 h-5 text-brand"></i>
+          <input class="bg-transparent w-full text-brand-ink placeholder:text-brand-ink/40 text-sm font-medium outline-none" placeholder="Surabaya">
+        </div>
+        <button class="bg-brand-ink text-white font-bold text-sm px-5 py-3 rounded-xl hover:bg-black whitespace-nowrap">Find a technician</button>
+      </div>
+
+      <div class="mt-6 flex flex-wrap items-center gap-x-6 gap-y-2 text-sm text-white/80">
+        <span class="inline-flex items-center gap-1.5"><i data-lucide="star" class="w-4 h-4 text-sun fill-sun"></i> 4.9 avg rating</span>
+        <span class="inline-flex items-center gap-1.5"><i data-lucide="badge-check" class="w-4 h-4 text-sun"></i> Fixed, upfront pricing</span>
+        <span class="inline-flex items-center gap-1.5"><i data-lucide="clock" class="w-4 h-4 text-sun"></i> Same-day slots</span>
+      </div>
+    </div>
+
+    <!-- phone / app preview card -->
+    <div class="relative hidden lg:block">
+      <div class="absolute -top-6 -left-6 bg-white text-brand-ink rounded-2xl shadow-soft p-4 w-52 z-10">
+        <div class="flex items-center gap-2 mb-1"><span class="w-8 h-8 rounded-lg bg-mint-100 grid place-items-center"><i data-lucide="wind" class="w-4 h-4 text-brand"></i></span><span class="text-xs font-bold">AC &amp; HVAC</span></div>
+        <p class="text-[11px] text-brand-ink/50 leading-snug">Agus W. · 4.9 ★ · Daikin Certified</p>
+        <p class="text-sm font-extrabold mt-1">Rp 150.000 <span class="text-[10px] font-semibold text-brand">fixed</span></p>
+      </div>
+      <div class="bg-white/10 border border-white/20 rounded-[2rem] p-6 backdrop-blur">
+        <div class="bg-white rounded-2xl shadow-soft p-5 text-brand-ink">
+          <p class="text-xs font-bold text-brand-ink/50">HOME CONDITION</p>
+          <div class="flex items-end justify-between mt-1"><span class="text-3xl font-extrabold">78%</span><span class="text-xs font-semibold text-amber-500">1 needs attention</span></div>
+          <div class="h-2 rounded-full bg-mint-100 mt-2 overflow-hidden"><div class="h-full w-[78%] bg-brand rounded-full"></div></div>
+          <div class="mt-4 space-y-2.5">
+            <div class="flex items-center justify-between text-sm"><span class="flex items-center gap-2"><span class="w-7 h-7 rounded-lg bg-blue-50 grid place-items-center"><i data-lucide="refrigerator" class="w-4 h-4 text-blue-500"></i></span>Fridge · Samsung</span><span class="font-bold text-brand">91%</span></div>
+            <div class="flex items-center justify-between text-sm"><span class="flex items-center gap-2"><span class="w-7 h-7 rounded-lg bg-purple-50 grid place-items-center"><i data-lucide="washing-machine" class="w-4 h-4 text-purple-500"></i></span>Washer · LG</span><span class="font-bold text-amber-500">55%</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="max-w-7xl mx-auto px-6 -mt-12 relative z-10">
+  <div class="bg-white rounded-3xl shadow-soft border border-mint-100 p-8">
+    <div class="flex items-end justify-between mb-6">
+      <div>
+        <h2 class="font-extrabold text-2xl">What can we fix today?</h2>
+        <p class="text-brand-ink/55 text-sm mt-1">Pick a category to see verified technicians near you.</p>
+      </div>
+      <a href="#" class="text-sm font-bold text-brand hidden sm:inline-flex items-center gap-1">See all <i data-lucide="chevron-right" class="w-4 h-4"></i></a>
+    </div>
+    <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
+      <!-- card -->
+      <a href="#" class="group rounded-2xl border border-mint-100 p-4 hover:shadow-card hover:-translate-y-0.5 transition">
+        <span class="w-12 h-12 rounded-xl bg-mint-100 grid place-items-center mb-3"><i data-lucide="wind" class="w-6 h-6 text-brand"></i></span>
+        <p class="font-bold text-sm">AC &amp; HVAC</p><p class="text-xs text-brand-ink/45 mt-0.5">from Rp 150k</p>
+      </a>
+      <a href="#" class="group rounded-2xl border border-mint-100 p-4 hover:shadow-card hover:-translate-y-0.5 transition">
+        <span class="w-12 h-12 rounded-xl bg-blue-50 grid place-items-center mb-3"><i data-lucide="refrigerator" class="w-6 h-6 text-blue-500"></i></span>
+        <p class="font-bold text-sm">Refrigerator</p><p class="text-xs text-brand-ink/45 mt-0.5">from Rp 120k</p>
+      </a>
+      <a href="#" class="group rounded-2xl border border-mint-100 p-4 hover:shadow-card hover:-translate-y-0.5 transition">
+        <span class="w-12 h-12 rounded-xl bg-purple-50 grid place-items-center mb-3"><i data-lucide="washing-machine" class="w-6 h-6 text-purple-500"></i></span>
+        <p class="font-bold text-sm">Washing Machine</p><p class="text-xs text-brand-ink/45 mt-0.5">from Rp 130k</p>
+      </a>
+      <a href="#" class="group rounded-2xl border border-mint-100 p-4 hover:shadow-card hover:-translate-y-0.5 transition">
+        <span class="w-12 h-12 rounded-xl bg-amber-50 grid place-items-center mb-3"><i data-lucide="tv" class="w-6 h-6 text-amber-500"></i></span>
+        <p class="font-bold text-sm">Television</p><p class="text-xs text-brand-ink/45 mt-0.5">from Rp 100k</p>
+      </a>
+      <a href="#" class="group rounded-2xl border border-mint-100 p-4 hover:shadow-card hover:-translate-y-0.5 transition">
+        <span class="w-12 h-12 rounded-xl bg-red-50 grid place-items-center mb-3"><i data-lucide="microwave" class="w-6 h-6 text-red-400"></i></span>
+        <p class="font-bold text-sm">Oven / Microwave</p><p class="text-xs text-brand-ink/45 mt-0.5">from Rp 110k</p>
+      </a>
+      <a href="#" class="group rounded-2xl border border-mint-100 p-4 hover:shadow-card hover:-translate-y-0.5 transition">
+        <span class="w-12 h-12 rounded-xl bg-cyan-50 grid place-items-center mb-3"><i data-lucide="droplets" class="w-6 h-6 text-cyan-500"></i></span>
+        <p class="font-bold text-sm">Water Heater</p><p class="text-xs text-brand-ink/45 mt-0.5">from Rp 140k</p>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST / WHY -->
+<section id="trust" class="max-w-7xl mx-auto px-6 py-20">
+  <div class="text-center max-w-2xl mx-auto mb-12">
+    <span class="text-xs font-bold text-brand uppercase tracking-wider">Why Fix-It Hub</span>
+    <h2 class="font-extrabold text-3xl md:text-4xl mt-2">We close the <span class="mark px-1">trust gap</span> in home repair.</h2>
+    <p class="text-brand-ink/55 mt-3">No more guessing who's at your door or what it'll cost. Every technician is vetted, every price is fixed.</p>
+  </div>
+  <div class="grid md:grid-cols-4 gap-5">
+    <div class="rounded-2xl bg-mint-50 p-6">
+      <span class="w-11 h-11 rounded-xl bg-white shadow-card grid place-items-center mb-4"><i data-lucide="shield-check" class="w-6 h-6 text-brand"></i></span>
+      <h3 class="font-bold">Verified &amp; certified</h3>
+      <p class="text-sm text-brand-ink/55 mt-1.5">Background-checked, brand-certified, continuously trained.</p>
+    </div>
+    <div class="rounded-2xl bg-mint-50 p-6">
+      <span class="w-11 h-11 rounded-xl bg-white shadow-card grid place-items-center mb-4"><i data-lucide="tag" class="w-6 h-6 text-brand"></i></span>
+      <h3 class="font-bold">Transparent pricing</h3>
+      <p class="text-sm text-brand-ink/55 mt-1.5">Fixed rates calculated instantly. No hidden fees, ever.</p>
+    </div>
+    <div class="rounded-2xl bg-mint-50 p-6">
+      <span class="w-11 h-11 rounded-xl bg-white shadow-card grid place-items-center mb-4"><i data-lucide="scan-search" class="w-6 h-6 text-brand"></i></span>
+      <h3 class="font-bold">AI diagnostics</h3>
+      <p class="text-sm text-brand-ink/55 mt-1.5">Snap a photo — our AI identifies the problem before booking.</p>
+    </div>
+    <div class="rounded-2xl bg-mint-50 p-6">
+      <span class="w-11 h-11 rounded-xl bg-white shadow-card grid place-items-center mb-4"><i data-lucide="calendar-check" class="w-6 h-6 text-brand"></i></span>
+      <h3 class="font-bold">Maintenance log</h3>
+      <p class="text-sm text-brand-ink/55 mt-1.5">Digital service history that extends your appliance lifespan.</p>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section id="how" class="bg-mint-50 py-20">
+  <div class="max-w-7xl mx-auto px-6">
+    <h2 class="font-extrabold text-3xl text-center mb-12">Book a fix in three steps</h2>
+    <div class="grid md:grid-cols-3 gap-8">
+      <div class="text-center">
+        <div class="w-14 h-14 rounded-2xl bg-brand text-white grid place-items-center mx-auto font-display font-black text-xl">1</div>
+        <h3 class="font-bold text-lg mt-4">Tell us the problem</h3>
+        <p class="text-sm text-brand-ink/55 mt-2 max-w-xs mx-auto">Search, browse a category, or scan your appliance with AI.</p>
+      </div>
+      <div class="text-center">
+        <div class="w-14 h-14 rounded-2xl bg-brand text-white grid place-items-center mx-auto font-display font-black text-xl">2</div>
+        <h3 class="font-bold text-lg mt-4">Pick a technician &amp; slot</h3>
+        <p class="text-sm text-brand-ink/55 mt-2 max-w-xs mx-auto">Compare verified profiles, ratings and fixed prices.</p>
+      </div>
+      <div class="text-center">
+        <div class="w-14 h-14 rounded-2xl bg-brand text-white grid place-items-center mx-auto font-display font-black text-xl">3</div>
+        <h3 class="font-bold text-lg mt-4">Relax — it's logged</h3>
+        <p class="text-sm text-brand-ink/55 mt-2 max-w-xs mx-auto">Pay in-app and we save the service to your maintenance log.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AI BAND -->
+<section id="ai" class="max-w-7xl mx-auto px-6 py-20">
+  <div class="rounded-3xl bg-brand-ink text-white p-10 md:p-14 grid lg:grid-cols-2 gap-10 items-center overflow-hidden relative">
+    <div class="absolute -right-20 -top-20 w-72 h-72 rounded-full bg-brand/30 blur-3xl"></div>
+    <div class="relative">
+      <span class="text-xs font-bold text-brand uppercase tracking-wider">AI Diagnostic Engine</span>
+      <h2 class="font-display font-black text-4xl mt-3 leading-tight">Know what's wrong<br>before you book.</h2>
+      <p class="text-white/70 mt-4 max-w-md">Upload a photo or video of your appliance. Our AI recognises the model, spots the problem, and matches you to the right specialist — with 85% average accuracy.</p>
+      <a href="#" class="inline-flex items-center gap-2 mt-6 bg-sun text-brand-ink font-bold px-5 py-3 rounded-full hover:brightness-105">Try AI scan <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+    </div>
+    <div class="relative bg-white/5 border border-white/10 rounded-2xl p-6">
+      <div class="flex gap-3 mb-4">
+        <div class="flex-1 bg-white/10 rounded-xl p-4 text-center"><i data-lucide="camera" class="w-6 h-6 mx-auto text-brand"></i><p class="text-xs mt-2 font-semibold">Upload photo</p></div>
+        <div class="flex-1 bg-white/10 rounded-xl p-4 text-center"><i data-lucide="video" class="w-6 h-6 mx-auto text-brand"></i><p class="text-xs mt-2 font-semibold">Upload video</p></div>
+      </div>
+      <div class="bg-white/10 rounded-xl p-4 space-y-3 text-sm">
+        <div class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-brand"></i> Detected: AC Daikin FT25JV2S</div>
+        <div class="flex items-center gap-2"><i data-lucide="alert-triangle" class="w-4 h-4 text-sun"></i> Likely issue: low refrigerant</div>
+        <div class="flex items-center gap-2"><i data-lucide="user-check" class="w-4 h-4 text-brand"></i> Matched: 3 HVAC specialists nearby</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="max-w-7xl mx-auto px-6 pb-20">
+  <div class="grid grid-cols-2 md:grid-cols-4 gap-4 text-center">
+    <div class="rounded-2xl border border-mint-100 p-6"><p class="font-display font-black text-4xl text-brand">12k+</p><p class="text-sm text-brand-ink/55 mt-1">Repairs completed</p></div>
+    <div class="rounded-2xl border border-mint-100 p-6"><p class="font-display font-black text-4xl text-brand">850+</p><p class="text-sm text-brand-ink/55 mt-1">Verified technicians</p></div>
+    <div class="rounded-2xl border border-mint-100 p-6"><p class="font-display font-black text-4xl text-brand">4.9★</p><p class="text-sm text-brand-ink/55 mt-1">Average rating</p></div>
+    <div class="rounded-2xl border border-mint-100 p-6"><p class="font-display font-black text-4xl text-brand">4</p><p class="text-sm text-brand-ink/55 mt-1">Cities &amp; growing</p></div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="max-w-7xl mx-auto px-6 pb-24">
+  <div class="rounded-3xl bg-brand text-white p-10 md:p-14 text-center wave-none relative overflow-hidden">
+    <div class="absolute inset-0 opacity-[0.1]" style="background-image:radial-gradient(circle at 80% 20%,#fff 2px,transparent 2px);background-size:30px 30px"></div>
+    <h2 class="relative font-display font-black text-4xl">Your next repair, sorted.</h2>
+    <p class="relative text-white/85 mt-3 max-w-md mx-auto">Get the trusted, AI-powered appliance repair platform — on web and mobile.</p>
+    <div class="relative mt-7 flex flex-wrap gap-3 justify-center">
+      <a href="#" class="bg-brand-ink text-white font-bold px-6 py-3 rounded-full hover:bg-black inline-flex items-center gap-2"><i data-lucide="apple" class="w-4 h-4"></i> App Store</a>
+      <a href="#" class="bg-white text-brand-ink font-bold px-6 py-3 rounded-full hover:bg-mint-50 inline-flex items-center gap-2"><i data-lucide="play" class="w-4 h-4"></i> Google Play</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="border-t border-mint-100 bg-mint-50">
+  <div class="max-w-7xl mx-auto px-6 py-12 grid md:grid-cols-4 gap-8 text-sm">
+    <div>
+      <div class="flex items-center gap-2.5 mb-3"><span class="w-8 h-8 rounded-lg bg-brand grid place-items-center text-white"><i data-lucide="wrench" class="w-4 h-4"></i></span><span class="font-extrabold">Fix-It Hub</span></div>
+      <p class="text-brand-ink/55">The trusted, AI-powered appliance repair platform in Indonesia.</p>
+    </div>
+    <div><p class="font-bold mb-3">Services</p><ul class="space-y-2 text-brand-ink/55"><li>AC &amp; HVAC</li><li>Refrigerator</li><li>Washing Machine</li><li>Television</li></ul></div>
+    <div><p class="font-bold mb-3">Company</p><ul class="space-y-2 text-brand-ink/55"><li>About</li><li>For Technicians</li><li>Careers</li><li>Contact</li></ul></div>
+    <div><p class="font-bold mb-3">Get the app</p><p class="text-brand-ink/55 mb-3">Available on iOS &amp; Android.</p><div class="flex gap-2"><span class="px-3 py-2 rounded-lg bg-white shadow-card text-xs font-semibold">App Store</span><span class="px-3 py-2 rounded-lg bg-white shadow-card text-xs font-semibold">Google Play</span></div></div>
+  </div>
+  <div class="border-t border-mint-200 py-5 text-center text-xs text-brand-ink/45">© 2026 Fix-It Hub · Technopreneur Project</div>
+</footer>
+
+<script>lucide.createIcons();</script>
+</body>
+</html>
